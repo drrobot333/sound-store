@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소리상점 | 효과음 236개, 듣고 골라 사세요</title>
+<meta name="description" content="절차적 합성으로 만든 효과음 236개. 전부 미리 듣고, 개별 또는 팩으로 살 수 있습니다. 48kHz/24bit WAV, 상업 사용 가능.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1714'/%3E%3Cg fill='%23ff5c1c'%3E%3Crect x='6' y='12' width='3' height='8'/%3E%3Crect x='11' y='8' width='3' height='16'/%3E%3Crect x='16' y='5' width='3' height='22'/%3E%3Crect x='21' y='10' width='3' height='12'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="fonts/SUIT-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#list">목록으로 건너뛰기</a>
+<header class="top">
+  <a class="logo" href="#"><span class="logo-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>소리상점</a>
+  <nav class="top-nav" aria-label="주요">
+    <a href="#packs">팩</a><a href="#list">효과음</a><a href="#license">라이선스</a><a href="#other">다른 상품</a>
+  </nav>
+  <button class="cart-btn" id="cartBtn" type="button" aria-label="장바구니 열기">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7h15l-1.5 9h-12z"/><path d="M6 7L5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/></svg>
+    <span class="cart-count" id="cartCount" hidden>0</span>
+  </button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>효과음 236개,<br>듣고 골라 사세요</h1>
+      <p class="hero-sub">샘플 없이 코드로 합성한 소리입니다. 전부 미리 들을 수 있어요.</p>
+      <ul class="specs">
+        <li><b>236</b><span>개</span></li>
+        <li><b>48kHz</b><span>24bit WAV</span></li>
+        <li><b>상업</b><span>사용 가능</span></li>
+        <li><b>$29</b><span>전체 팩</span></li>
+      </ul>
+    </div>
+    <div class="hero-pack" id="packs">
+      <div class="pack-head"><span>전체 팩</span><span class="pack-off" id="packOff"></span></div>
+      <div class="pack-price"><s id="packSum"></s><strong>$29</strong></div>
+      <div class="pack-bar" aria-hidden="true"><i id="packBar"></i></div>
+      <p class="pack-note" id="packNote"></p>
+      <button class="btn-primary" id="buyFull" type="button">전체 팩 담기</button>
+    </div>
+  </section>
+
+  <section class="cat-packs" aria-label="카테고리 팩">
+    <h2>카테고리 팩</h2>
+    <div class="cat-pack-grid" id="catPacks"></div>
+  </section>
+
+  <div class="layout" id="list">
+    <aside class="side" aria-label="카테고리">
+      <h2>카테고리</h2>
+      <div id="catList" role="listbox" aria-label="카테고리 선택"></div>
+    </aside>
+    <section class="main-list">
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="코인, 클릭, coin…" aria-label="효과음 검색">
+        </label>
+        <select id="sort" aria-label="정렬">
+          <option value="cat">카테고리순</option>
+          <option value="priceAsc">가격 낮은순</option>
+          <option value="priceDesc">가격 높은순</option>
+          <option value="durDesc">길이 긴순</option>
+        </select>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="rows" id="rows"></div>
+      <button class="btn-more" id="more" type="button" hidden>더 보기</button>
+      <p class="empty" id="empty" hidden>찾는 소리가 없어요. 검색어를 바꿔보세요.</p>
+    </section>
+  </div>
+
+  <section class="license" id="license">
+    <h2>라이선스</h2>
+    <div class="license-grid">
+      <div><h3>쓸 수 있는 곳</h3><ul>
+        <li>게임, 앱, 영상, 광고, 방송</li>
+        <li>상업 프로젝트 포함, 개수 제한 없음</li>
+        <li>편집·변형 가능</li></ul></div>
+      <div><h3>안 되는 것</h3><ul>
+        <li>소리 파일 자체를 다시 팔기</li>
+        <li>효과음 팩으로 묶어 재배포하기</li>
+        <li>상표·로고 사운드로 등록하기</li></ul></div>
+      <div><h3>받는 파일</h3><ul>
+        <li>48kHz / 24bit 스테레오 WAV</li>
+        <li>결제 후 바로 다운로드</li>
+        <li>미리듣기는 mp3, 원본은 WAV</li></ul></div>
+    </div>
+  </section>
+
+  <section class="other" id="other">
+    <h2>다른 상품</h2>
+    <div class="other-rows">
+      <div class="other-row"><span class="other-name">한국 실무 검수 플러그인</span><span class="other-meta">Figma · KWCAG·맞춤법·더미데이터</span><span class="other-price">$12</span><span class="badge-wait">심사 중</span></div>
+      <div class="other-row"><span class="other-name">한국 폼 패턴 플러그인</span><span class="other-meta">Figma · 인증·주소·약관 생성</span><span class="other-price">$10</span><span class="badge-wait">준비 중</span></div>
+      <div class="other-row"><span class="other-name">프리랜서 월말 정산 템플릿</span><span class="other-meta">Excel · 매출·미수금·경비</span><span class="other-price">₩9,900</span><span class="badge-wait">준비 중</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>소리상점 · 절차적 합성 효과음</p>
+  <p class="foot-note">미리듣기 mp3는 확인용입니다. 구매하면 WAV 원본을 받습니다.</p>
+</footer>
+
+<div class="drawer-backdrop" id="backdrop" hidden></div>
+<aside class="drawer" id="drawer" aria-label="장바구니" hidden>
+  <div class="drawer-head"><h2>장바구니</h2>
+    <button id="drawerClose" type="button" aria-label="닫기">✕</button></div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <p class="drawer-empty" id="drawerEmpty">담은 게 없어요.</p>
+  <div class="drawer-foot">
+    <div class="drawer-total"><span>합계</span><strong id="drawerTotal">$0</strong></div>
+    <button class="btn-primary" id="checkout" type="button">결제하기</button>
+    <p class="checkout-note" id="checkoutNote">결제는 Polar로 연결됩니다. 카드 결제 후 바로 다운로드돼요.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
